@@ -1,0 +1,18 @@
+{
+    "U-Net": {
+        "dice": 11.57,
+        "iou": 7.69,
+        "precision": 16.06,
+        "recall": 42.12,
+        "small_dice": 12.98,
+        "large_dice": 18.39
+    },
+    "MSA-Net": {
+        "dice": 10.05,
+        "iou": 6.77,
+        "precision": 38.35,
+        "recall": 34.19,
+        "small_dice": 14.19,
+        "large_dice": 12.81
+    }
+}
